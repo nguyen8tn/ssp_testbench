@@ -1,0 +1,17 @@
+// SPI Sequencer
+`ifndef SPI_SEQUENCER_SV
+`define SPI_SEQUENCER_SV
+
+class spi_sequencer extends uvm_sequencer #(spi_seq_item);
+  
+  // UVM Factory registration
+  `uvm_component_utils(spi_sequencer)
+  
+  // Constructor
+  function new(string name = "spi_sequencer", uvm_component parent = null);
+    super.new(name, parent);
+  endfunction
+  
+endclass : spi_sequencer
+
+`endif // SPI_SEQUENCER_SV
